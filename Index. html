@@ -1,0 +1,119 @@
+
+Ch
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Hive | Tote Bag Painting Event</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#222;
+}
+
+.hero{
+    background:linear-gradient(135deg,#ffb347,#ffcc33);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.logo{
+    width:180px;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.tagline{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.event-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    max-width:500px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.event-card h2{
+    margin-bottom:15px;
+}
+
+.event-card p{
+    margin:10px 0;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#000;
+    color:white;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    opacity:0.9;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <!-- Replace logo.png with your logo file -->
+    <img src="logo.png" alt="The Hive Logo" class="logo">
+
+    <h1>THE HIVE</h1>
+    <p class="tagline">Creative Experiences for Everyone 🎨</p>
+
+    <div class="event-card">
+        <h2>Tote Bag Painting Workshop</h2>
+
+        <p><strong>Date:</strong> 5 July 2026</p>
+        <p><strong>Venue:</strong> To Be Announced</p>
+        <p>Join us for a fun and creative tote bag painting experience. Design your own tote bag and take it home!</p>
+
+        <!-- Replace # with your ticket booking link -->
+        <a href="#" class="btn">Book Tickets</a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 The Hive. All Rights Reserved.
+</footer>
+
+</body>
+</html>
